@@ -14,6 +14,7 @@ sudo apt full-upgrade -y
 
 # Important stuff that should be done first.
 sudo apt install -y apt-transport-https # Needs to be installed on Ubuntu 26.04.
+sudo apt install -y wget # Debian compatibility: Not included in Debian by default.
 sudo apt install -y ca-certificates # Mono needs it, already installed on Ubuntu 26.04.
 sudo apt install -y dirmngr # Mono needs it, already installed on Ubuntu 26.04.
 sudo apt install -y gnupg # Mono needs it, already installed on Ubuntu 26.04.
@@ -169,7 +170,7 @@ for f in org.gimp.GIMP org.kde.kdenlive; do
     flatpak install flathub --noninteractive -y $f
 done
 if [[ "$arch" == "x86_64" || "$arch" == "amd64" ]]; then
-    for f in com.discordapp.Discord com.obsproject.Studio com.slack.Slack; do
+    for f in com.discordapp.Discord com.obsproject.Studio com.slack.Slack io.github.flattool.Warehouse; do
         flatpak install flathub --noninteractive -y $f
     done
 fi
@@ -186,7 +187,7 @@ sudo apt install -y pcmanfm
 sudo apt install -y qbittorrent
 
 # Big things that should be installed last.
-sudo apt install -y steam
+sudo apt install -y steam-installer
 sudo apt install -y wine
 
 # Finish with updates, this time update certs too.

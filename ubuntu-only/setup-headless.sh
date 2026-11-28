@@ -14,6 +14,7 @@ sudo apt full-upgrade -y
 
 # Important stuff that should be done first.
 sudo apt install -y apt-transport-https # Needs to be installed on Ubuntu 26.04.
+sudo apt install -y wget # Debian compatibility: Not included in Debian by default.
 sudo apt install -y ca-certificates # Mono needs it, already installed on Ubuntu 26.04.
 sudo apt install -y dirmngr # Mono needs it, already installed on Ubuntu 26.04.
 sudo apt install -y gnupg # Mono needs it, already installed on Ubuntu 26.04.
