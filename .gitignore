@@ -1,0 +1,17 @@
+# Static checks
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# System-specific
+$RECYCLE.BIN/
+*.autosave
+*~
+~$*
+.DS_Store
+.Trash-*
+[Tt]humbs.db
+__MACOSX
+desktop.ini
+logo.h
+logs/

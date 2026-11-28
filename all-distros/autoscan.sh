@@ -24,7 +24,7 @@ fi
 
 echo
 echo "Computer will start automatically scanning in a few seconds... "
-SLTIME=$(($TIME-5))
+SLEEP_TIME=$(($TIME-5))
 sleep 5
 
 while true; do
@@ -36,7 +36,7 @@ while true; do
     rm $FILENAME.tiff
     echo
     echo "Done scanning $FILENAME.$FORMAT, waiting $TIME seconds for next scan... "
-    sleep $SLTIME
+    sleep $SLEEP_TIME
     echo
     echo "5... "
     sleep 1
