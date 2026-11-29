@@ -101,10 +101,16 @@ sudo apt install -y python3-gpg # Dropbox
 sudo apt install -y steam-devices # Steam devices
 sudo apt install -y x264
 if [[ "$arch" == "x86_64" || "$arch" == "amd64" ]]; then
+    # Add i386 architecture for 32-bit libs if not already added (ex: Debian).
+    # This is pretty much only needed for Steam :( everything else is 64-bit.
+    sudo dpkg --add-architecture i386
+    sudo apt update
     sudo apt install -y lib32z1
     sudo apt install -y lib32stdc++6
     sudo apt install -y libgtk2.0-0:i386 # Steam controller
     sudo apt install -y libxtst6:i386 # Steam controller
+    sudo apt install -y steam-libs-i386
+    sudo apt install -y steam-libs
 fi
 
 # Developer tools, useful for everyone, ex: for compiling software.
